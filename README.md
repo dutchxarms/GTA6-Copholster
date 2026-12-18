@@ -26,4 +26,6 @@ Launch the game and select a compatible police character.
 Compatibility
 This is an early release. Not all 142 character models have been individually tested. Minor animation issues may occur.
 
+https://www.youtube.com/watch?v=luL2J27L85A&feature=youtu.be
+
 Created by DutchxArms
